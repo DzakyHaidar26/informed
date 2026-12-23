@@ -1,0 +1,12 @@
+              precision    recall  f1-score   support
+
+     Negatif       0.99      0.97      0.98       729
+     Positif       0.97      0.99      0.98       677
+
+    accuracy                           0.98      1406
+   macro avg       0.98      0.98      0.98      1406
+weighted avg       0.98      0.98      0.98      1406
+
+Confusion Matrix:
+[[710  19]
+ [  7 670]]

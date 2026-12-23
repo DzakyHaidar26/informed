@@ -1,0 +1,2 @@
+model_sentimen_neobank/*.safetensors filter=lfs diff=lfs merge=lfs -text
+model_sentimen_neobank/*.bin filter=lfs diff=lfs merge=lfs -text
